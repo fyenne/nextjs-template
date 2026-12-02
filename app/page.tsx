@@ -2303,6 +2303,16 @@ export default function Home() {
           {musicMuted ? "muted" : "music"}
         </button>
         <audio ref={musicRef} src="/music/bwv565-fugue.mp3" loop autoPlay playsInline />
+        <footer className="pointer-events-auto absolute inset-x-0 bottom-[max(0.65rem,env(safe-area-inset-bottom))] z-50 flex justify-center px-16">
+          <a
+            href="https://beian.miit.gov.cn/"
+            target="_blank"
+            rel="noreferrer"
+            className="rounded bg-black/30 px-2 py-1 text-center font-mono text-[11px] text-[#e8e2d5]/85 underline decoration-[#e8e2d5]/40 underline-offset-2 backdrop-blur-[2px] hover:text-white"
+          >
+            沪ICP备2026064450号
+          </a>
+        </footer>
         <p
           ref={dogCoordsRef}
           hidden
